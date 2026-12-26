@@ -17,13 +17,13 @@ The AS608 optical fingerprint sensor often fails to recognize dry, wet, or oily 
 
 ## System Overview
 
-![Schematic](public/images/skripsi-schematic.webp)
+![Schematic](frontend/public/images/skripsi-schematic.webp)
 
 The ESP32 reads the image from the sensor and sends it to the laptop over USB. The laptop processes the image, identifies the user, stores the result, and shows it on the dashboard.
 
 ## Hardware
 
-![Hardware](public/images/skripsi-hardware.webp)
+![Hardware](frontend/public/images/skripsi-hardware.webp)
 
 | Component                     | Function                                  |
 | ----------------------------- | ----------------------------------------- |
@@ -42,13 +42,13 @@ The ESP32 reads the image from the sensor and sends it to the laptop over USB. T
 
 ## 3D Casing
 
-![3D casing](public/images/skripsi-3dcasing.webp)
+![3D casing](frontend/public/images/skripsi-3dcasing.webp)
 
 A custom 3D-printed enclosure that holds the board and keeps the sensor accessible from the front.
 
 ## Web Dashboard
 
-![Dashboard](public/images/skripsi-dashboard.webp)
+![Dashboard](frontend/public/images/skripsi-dashboard.webp)
 
 ## Results
 
